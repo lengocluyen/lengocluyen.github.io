@@ -141,9 +141,9 @@
           url: https://github.com/lengocluyen/semantics-constrained-counterfactuel-recourse
     - title: "From Learning Resources to Competencies: LLM-Based Tagging with Evidence and Graph Constraints"
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Bertrand Laforge"
-      venue: "27th International Conference on AI in Education, Jun 2026, Seoul, South Korea"
+      venue: "27th International Conference on AI in Education, Jun 2026, Seoul, South Korea, pp. 616-631"
       year: 2026
-      url: https://hal.science/hal-05634864
+      url: https://link.springer.com/chapter/10.1007/978-3-032-29744-0_41
       links:
         - label: PDF
           url: https://hal.science/hal-05634864/document
