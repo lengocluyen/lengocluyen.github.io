@@ -167,7 +167,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Bertrand Laforge"
       venue: "IEEE 29th International Conference on Computer Supported Cooperative Work in Design (CSCWD 2026), May 2026, Fuzhou, China"
       year: 2026
-      url: https://hal.science/hal-05610286
+      url: https://ieeexplore.ieee.org/document/11582287
       links:
         - label: PDF
           url: https://hal.science/hal-05610286/document
@@ -185,9 +185,9 @@
           url: https://arxiv.org/abs/2604.15341
     - title: "Automated Skill Decomposition Meets Expert Ontologies: Bridging the Granularity Gap with LLMs"
       authors: "Ngoc Luyen Le, Marie-Hélène Abel"
-      venue: "International Conference on Management of Digital EcoSystems (MEDES), Nov 2025, Ho Chi Minh City, Viet Nam"
+      venue: "International Conference on Management of Digital EcoSystems (MEDES), Nov 2025, Ho Chi Minh City, Viet Nam, CCIS 3103, pp. 537-552"
       year: 2025
-      url: https://arxiv.org/abs/2510.11313
+      url: https://link.springer.com/chapter/10.1007/978-3-032-36547-7_40
       links:
         - label: PDF
           url: https://hal.science/hal-05450473/document
@@ -201,7 +201,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel"
       venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), Oct 2025, Vienna, Austria"
       year: 2025
-      url: https://arxiv.org/abs/2507.18479
+      url: https://ieeexplore.ieee.org/document/11343557
       links:
         - label: PDF
           url: https://hal.science/hal-05450451/document
@@ -221,7 +221,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel"
       venue: "IEEE 28th International Conference on Computer Supported Cooperative Work in Design, May 2025, Compiègne, France"
       year: 2025
-      url: https://hal.science/hal-05001120
+      url: https://ieeexplore.ieee.org/document/11033340
       links:
         - label: PDF
           url: https://hal.science/hal-05001120/document
@@ -231,7 +231,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel"
       venue: "8th International Conference on Information Technology & Systems (ICITS), 2025, Mexico City, Mexico"
       year: 2025
-      url: https://hal.science/hal-05001083
+      url: https://link.springer.com/chapter/10.1007/978-3-031-93103-1_10
       links:
         - label: PDF
           url: https://hal.science/hal-05001083/document
@@ -241,7 +241,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel"
       venue: "11th International Conference on Advanced Intelligent Systems and Informatics (AISI), 2025, Port Said, Egypt"
       year: 2025
-      url: https://inria.hal.science/hal-04961071
+      url: https://link.springer.com/chapter/10.1007/978-3-031-81308-5_1
       links:
         - label: PDF
           url: https://inria.hal.science/hal-04961071/document
@@ -249,7 +249,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel"
       venue: "16th International Conference on Management of Digital EcoSystems (MEDES), 2024, Naples, Italy"
       year: 2024
-      url: https://hal.science/hal-05001106
+      url: https://link.springer.com/chapter/10.1007/978-3-031-93598-5_6
       links:
         - label: PDF
           url: https://hal.science/hal-05001106/document
@@ -259,7 +259,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Philippe Gouspillou"
       venue: "27th IEEE International Conference on Computer Supported Cooperative Work in Design (CSCWD), 2024, Tianjin, China"
       year: 2024
-      url: https://hal.science/hal-04645427
+      url: https://ieeexplore.ieee.org/document/10580431
       links:
         - label: PDF
           url: https://hal.science/hal-04645427/document
@@ -271,7 +271,7 @@
       authors: "Ngoc Luyen Le, Elsa Negre, Marie-Hélène Abel"
       venue: "57th Hawaii International Conference on System Sciences (HICSS), 2024, Oahu, Hawaii"
       year: 2024
-      url: https://hal.science/hal-04378722
+      url: https://doi.org/10.24251/HICSS.2024.261
       links:
         - label: PDF
           url: https://hal.science/hal-04378722/document
@@ -283,7 +283,7 @@
       authors: "Ngoc Luyen Le, Jinfeng Zhong, Elsa Negre, Marie-Hélène Abel"
       venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2023, Oahu, Hawaii"
       year: 2023
-      url: https://hal.science/hal-04454260
+      url: https://ieeexplore.ieee.org/document/10394630
       links:
         - label: PDF
           url: https://hal.science/hal-04454260/document
@@ -293,7 +293,7 @@
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Philippe Gouspillou"
       venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2023, Oahu, Hawaii"
       year: 2023
-      url: https://hal.science/hal-04454269
+      url: https://ieeexplore.ieee.org/document/10394410
       links:
         - label: PDF
           url: https://hal.science/hal-04454269/document
@@ -303,8 +303,10 @@
       authors: "Ngoc Luyen Le, Jinfeng Zhong, Elsa Negre, Marie-Hélène Abel"
       venue: "56th Hawaii International Conference on System Sciences (HICSS), 2023, Maui, Hawaii"
       year: 2023
-      url: https://scholarspace.manoa.hawaii.edu/server/api/core/bitstreams/cc2753a1-fa6a-4f6a-8f35-a4275214816d/content
+      url: https://hdl.handle.net/10125/102854
       links:
+        - label: PDF
+          url: https://scholarspace.manoa.hawaii.edu/server/api/core/bitstreams/cc2753a1-fa6a-4f6a-8f35-a4275214816d/content
         - label: arXiv
           url: https://arxiv.org/abs/2306.04553
         - label: Code
@@ -323,7 +325,7 @@
       authors: "Ngoc Luyen Le, Yannis Haralambous, Philippe Lenca"
       venue: "6th International Conference on Social Networks Analysis, Management and Security (SNAMS), 2019, Granada, Spain"
       year: 2019
-      url: https://hal.science/hal-02280800/
+      url: https://ieeexplore.ieee.org/document/8931868
       links:
         - label: PDF
           url: https://hal.science/hal-02280800/document
@@ -343,7 +345,7 @@
       authors: "Ngoc Luyen Le, Anne Tireau, Aravind Venkatesan, Pascal Neveu, Pierre Larmande"
       venue: "6th International Conference on Web Intelligence, Mining and Semantics (WIMS'16), 2016, Nimes, France"
       year: 2016
-      url: https://hal.science/hal-01411565v1
+      url: https://dl.acm.org/doi/10.1145/2912845.2912869
       links:
         - label: PDF
           url: https://hal.science/hal-01411565/document
