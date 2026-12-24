@@ -9,6 +9,14 @@
   icon: fas fa-newspaper
   noun: "articles"
   items:
+    - title: "An ontology-guided framework for skill decomposition with large language models"
+      authors: "Ngoc Luyen Le, Marie-Hélène Abel, Bertrand Laforge"
+      venue: "World Wide Web, Volume 30, article number 4"
+      year: 2026
+      url: https://link.springer.com/article/10.1007/s11280-026-01446-3
+      links:
+        - label: Read
+          url: "https://link.springer.com/epdf/10.1007/s11280-026-01446-3?sharing_token=uO--VyuK_Erv0wAnWX3DZ_e4RwlQNchNByi7wbcMAY5IRn4yFfprWut4Yp4NN-m_bVUNhPHV-fKgE6Eux483x199oBvfx4piPJKDWFgYQS294G_SJq89PpcY0r-u7gBJa6X8J6C3zyH2zIrV_L4EaHPk66_habjZFboxgfMJNQI%3D"
     - title: "From Prompts to Context: An Ontology-Driven Framework for Human-Generative AI Collaboration"
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Bertrand Laforge"
       venue: "Information Systems Frontiers"
@@ -23,9 +31,9 @@
           url: https://github.com/lengocluyen/ccai_ontology
     - title: "Development of ontological knowledge bases by leveraging large language models"
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Philippe Gouspillou"
-      venue: "International Journal of Knowledge Management Studies, Volume 17, article number 2"
+      venue: "International Journal of Knowledge Management Studies, 17(2), pp. 172-206"
       year: 2026
-      url: https://arxiv.org/abs/2601.10436
+      url: https://doi.org/10.1504/IJKMS.2026.153906
       links:
         - label: arXiv
           url: https://arxiv.org/abs/2601.10436
@@ -129,7 +137,7 @@
           url: https://github.com/lengocluyen/ldt-early-warning
     - title: "From Student Risk Prediction to SC2R: Semantics-Constrained Counterfactual Recourse for Educational Decision Support"
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Bertrand Laforge"
-      venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), Oct 2026, Bellevue, WA, USA"
+      venue: "IEEE International Conference on Systems, Man, and Cybernetics (SMC), Oct 2026, Bellevue, WA, USA, pp. 1827-1832"
       year: 2026
       url: https://ieeexplore.ieee.org/document/11789253
       links:
@@ -165,7 +173,7 @@
           url: https://github.com/lengocluyen/leap-early-prediction
     - title: "KG-First, LLM-Fallback: A Hybrid Microservice for Grounded Skill Search and Explanation"
       authors: "Ngoc Luyen Le, Marie-Hélène Abel, Bertrand Laforge"
-      venue: "IEEE 29th International Conference on Computer Supported Cooperative Work in Design (CSCWD 2026), May 2026, Fuzhou, China"
+      venue: "IEEE 29th International Conference on Computer Supported Cooperative Work in Design (CSCWD 2026), May 2026, Fuzhou, China, pp. 3397-3402"
       year: 2026
       url: https://ieeexplore.ieee.org/document/11582287
       links:

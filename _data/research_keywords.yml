@@ -106,10 +106,11 @@ themes:
 - label: Ontologies
   slug: ontologies
   phase: recsys
-  count: 12
+  count: 13
   first: 2022
   last: 2026
   papers:
+  - An ontology-guided framework for skill decomposition with large language models
   - 'From Prompts to Context: An Ontology-Driven Framework for Human-Generative AI Collaboration'
   - Development of ontological knowledge bases by leveraging large language models
   - Ontology-based crisis simulation system for population sheltering management
@@ -122,7 +123,7 @@ themes:
   - 'Vers un cadre ontologique pour la gestion des compétences: à des fins de formation, de recrutement, de métier, ou de recherches associées'
   - Système de simulations de crises, basé sur une ontologie, pour la mise à l'abri des populations
   - Apport des ontologies pour le calcul de la similarité sémantique au sein d'un système de recommandation
-  size: 4
+  size: 5
 - label: Recommender systems
   slug: recommender-systems
   phase: recsys
@@ -211,15 +212,15 @@ themes:
   - Enhancing Context‐Aware Recommender Systems Through Deep Feature Interaction Learning
   - Joint Group Profiling and Recommendation via Deep Neural Network-based Multi-Task Learning
   size: 1
-- label: Student modeling
-  slug: student-modeling
+- label: Skill decomposition
+  slug: skill-decomposition
   phase: edu
   count: 2
-  first: 2026
+  first: 2025
   last: 2026
   papers:
-  - An Incremental Knowledge-Graph Learner Digital Twin for Evidence-Grounded Early Warning
-  - 'From Student Risk Prediction to SC2R: Semantics-Constrained Counterfactual Recourse for Educational Decision Support'
+  - An ontology-guided framework for skill decomposition with large language models
+  - 'Automated Skill Decomposition Meets Expert Ontologies: Bridging the Granularity Gap with LLMs'
   size: 1
 - label: Generative AI
   slug: generative-ai
@@ -242,6 +243,37 @@ themes:
   - 'From Student Risk Prediction to SC2R: Semantics-Constrained Counterfactual Recourse for Educational Decision Support'
   - When Can We Trust Early Warnings? Leakage-Excluded Early Outcome Prediction from LMS Interaction Logs
   size: 2
+- label: Large language models
+  slug: large-language-models
+  phase: edu
+  count: 7
+  first: 2025
+  last: 2026
+  papers:
+  - An ontology-guided framework for skill decomposition with large language models
+  - Development of ontological knowledge bases by leveraging large language models
+  - 'From Learning Resources to Competencies: LLM-Based Tagging with Evidence and Graph Constraints'
+  - 'KG-First, LLM-Fallback: A Hybrid Microservice for Grounded Skill Search and Explanation'
+  - 'MRGEN: A Conceptual Framework for LLM-Powered Mixed Reality Authoring Tools for Education'
+  - 'Automated Skill Decomposition Meets Expert Ontologies: Bridging the Granularity Gap with LLMs'
+  - How Well Do LLMs Predict Prerequisite Skills? Zero-Shot Comparison to Expert-Defined Concepts
+  size: 3
+- label: Competencies & skills
+  slug: competencies-skills
+  phase: edu
+  count: 8
+  first: 2025
+  last: 2026
+  papers:
+  - An ontology-guided framework for skill decomposition with large language models
+  - 'From Prompts to Context: An Ontology-Driven Framework for Human-Generative AI Collaboration'
+  - 'From Learning Resources to Competencies: LLM-Based Tagging with Evidence and Graph Constraints'
+  - 'KG-First, LLM-Fallback: A Hybrid Microservice for Grounded Skill Search and Explanation'
+  - 'Automated Skill Decomposition Meets Expert Ontologies: Bridging the Granularity Gap with LLMs'
+  - How Well Do LLMs Predict Prerequisite Skills? Zero-Shot Comparison to Expert-Defined Concepts
+  - 'Modeling and Visualizing Competency Progression: A Semantic Integration of Pedagogical Graphs and Generative AI'
+  - 'Vers un cadre ontologique pour la gestion des compétences: à des fins de formation, de recrutement, de métier, ou de recherches associées'
+  size: 4
 - label: Education
   slug: education
   phase: edu
@@ -255,35 +287,6 @@ themes:
   - 'MRGEN: A Conceptual Framework for LLM-Powered Mixed Reality Authoring Tools for Education'
   - 'Modeling and Visualizing Competency Progression: A Semantic Integration of Pedagogical Graphs and Generative AI'
   - 'From Individual to Group: Developing a Context-Aware Multi-Criteria Group Recommender System'
-  size: 3
-- label: Competencies & skills
-  slug: competencies-skills
-  phase: edu
-  count: 7
-  first: 2025
-  last: 2026
-  papers:
-  - 'From Prompts to Context: An Ontology-Driven Framework for Human-Generative AI Collaboration'
-  - 'From Learning Resources to Competencies: LLM-Based Tagging with Evidence and Graph Constraints'
-  - 'KG-First, LLM-Fallback: A Hybrid Microservice for Grounded Skill Search and Explanation'
-  - 'Automated Skill Decomposition Meets Expert Ontologies: Bridging the Granularity Gap with LLMs'
-  - How Well Do LLMs Predict Prerequisite Skills? Zero-Shot Comparison to Expert-Defined Concepts
-  - 'Modeling and Visualizing Competency Progression: A Semantic Integration of Pedagogical Graphs and Generative AI'
-  - 'Vers un cadre ontologique pour la gestion des compétences: à des fins de formation, de recrutement, de métier, ou de recherches associées'
-  size: 3
-- label: Large language models
-  slug: large-language-models
-  phase: edu
-  count: 6
-  first: 2025
-  last: 2026
-  papers:
-  - Development of ontological knowledge bases by leveraging large language models
-  - 'From Learning Resources to Competencies: LLM-Based Tagging with Evidence and Graph Constraints'
-  - 'KG-First, LLM-Fallback: A Hybrid Microservice for Grounded Skill Search and Explanation'
-  - 'MRGEN: A Conceptual Framework for LLM-Powered Mixed Reality Authoring Tools for Education'
-  - 'Automated Skill Decomposition Meets Expert Ontologies: Bridging the Granularity Gap with LLMs'
-  - How Well Do LLMs Predict Prerequisite Skills? Zero-Shot Comparison to Expert-Defined Concepts
   size: 3
 - label: Explainability
   slug: explainability
@@ -305,4 +308,14 @@ themes:
   papers:
   - 'From Learning Resources to Competencies: LLM-Based Tagging with Evidence and Graph Constraints'
   - When Can We Trust Early Warnings? Leakage-Excluded Early Outcome Prediction from LMS Interaction Logs
+  size: 1
+- label: Student modeling
+  slug: student-modeling
+  phase: edu
+  count: 2
+  first: 2026
+  last: 2026
+  papers:
+  - An Incremental Knowledge-Graph Learner Digital Twin for Evidence-Grounded Early Warning
+  - 'From Student Risk Prediction to SC2R: Semantics-Constrained Counterfactual Recourse for Educational Decision Support'
   size: 1
